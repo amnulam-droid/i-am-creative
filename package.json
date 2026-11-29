@@ -1,0 +1,13 @@
+{
+  "name": "i-am-creative",
+  "version": "0.2.0",
+  "private": true,
+  "description": "AI-powered creative studio for scripts and video prompts",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  },
+  "engines": { "node": ">=18" }
+}

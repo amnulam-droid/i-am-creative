@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>i,Am creative — AI Creative Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">i,</span><span>Am creative</span></a>
+    <span class="top-note">YOUR AI CREATIVE STUDIO</span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> CREATIVE WORKSPACE</div>
+      <h1>Ide hebatmu,<br><span>jadi karya nyata.</span></h1>
+      <p>Buat naskah, storyboard, prompt gambar, dan prompt video dalam satu tempat.</p>
+    </section>
+    <section class="workspace">
+      <form id="creator-form" class="panel">
+        <div class="panel-heading">
+          <div><span class="eyebrow">AI CONTENT GENERATOR</span><h2>Mulai berkarya</h2></div>
+          <span class="spark">✦</span>
+        </div>
+        <label for="mode">Apa yang ingin dibuat?</label>
+        <select id="mode">
+          <option>Buat paket konten video lengkap</option>
+          <option>Naskah dan dialog</option>
+          <option>Storyboard per adegan</option>
+          <option>Prompt gambar per adegan</option>
+          <option>Prompt video AI</option>
+          <option>Caption dan hashtag</option>
+          <option>Ide konten viral</option>
+        </select>
+        <label for="topic">Tema atau ide konten</label>
+        <textarea id="topic" rows="4" placeholder="Contoh: Kisah cinta lucu mahasiswa baru di kampus..." required></textarea>
+        <div class="two-col">
+          <div><label for="duration">Durasi</label><select id="duration"><option>30 detik</option><option>60 detik</option><option>90 detik</option><option>3 menit</option></select></div>
+          <div><label for="platform">Platform</label><select id="platform"><option>TikTok</option><option>Instagram Reels</option><option>YouTube Shorts</option><option>YouTube</option></select></div>
+        </div>
+        <label for="style">Gaya konten</label>
+        <select id="style"><option>Lucu dan menghibur</option><option>Dramatis dan bikin penasaran</option><option>Romantis dan menyentuh</option><option>Horor komedi</option><option>Dokumenter realistis</option><option>Promosi produk</option></select>
+        <button id="submit-btn" type="submit"><span>✦</span> Buat dengan AI <span class="arrow">→</span></button>
+        <p class="hint">Hasil dibuat oleh AI setelah API key diaktifkan di server.</p>
+      </form>
+      <section class="panel result-panel">
+        <div class="result-head"><div><span class="eyebrow">YOUR CREATION</span><h2>Hasil karyamu</h2></div><button id="copy-btn" class="copy-btn" type="button" disabled>Salin hasil</button></div>
+        <div id="empty" class="empty-state"><div class="empty-icon">✧</div><h3>Ruang ide dimulai di sini</h3><p>Masukkan ide di sebelah kiri, lalu tekan “Buat dengan AI”. Hasilnya akan muncul di area ini.</p></div>
+        <div id="loading" class="empty-state" hidden><div class="loader"></div><h3>Sedang meracik ide...</h3><p>AI sedang menyusun karya terbaikmu.</p></div>
+        <pre id="result" hidden></pre>
+        <div id="error" class="error" hidden></div>
+      </section>
+    </section>
+    <footer>i,Am creative <span>•</span> Create something meaningful.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
